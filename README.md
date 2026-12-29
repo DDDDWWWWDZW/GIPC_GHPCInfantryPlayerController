@@ -1,7 +1,7 @@
 # GIPC    GHPC Infantry Player Controller
 
-This mod is created by 芝士大嘴蛙（DDDDWWWWDZW）
-The GIPC (GIC) mod aims to let players control the game’s existing infantry as a squad in first person, making combat more diverse and enabling combined arms operations with vehicles and infantry.
+- This mod is created by 芝士大嘴蛙（DDDDWWWWDZW）
+- The GIPC (GIC) mod aims to let players control the game’s existing infantry as a squad in first person, making combat more diverse and enabling combined arms operations with vehicles and infantry.
 
 ## Releases
 Download the latest `GIC.dll` from the [Releases](../../releases) page.
